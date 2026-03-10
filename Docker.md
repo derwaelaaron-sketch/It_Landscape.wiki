@@ -1,1 +1,1 @@
-In dit hoofdstuk vindt u de informatie over docker  ![alt](url)
+In dit hoofdstuk vindt u de informatie over docker  ![alt](file:///C:/Users/Aaron/Desktop/docker-image.jpeg)
