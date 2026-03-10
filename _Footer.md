@@ -1,1 +1,1 @@
-hey
+Welkom bij GitHub wiki voor het vak It_Landscape
