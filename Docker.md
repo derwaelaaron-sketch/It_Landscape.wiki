@@ -1,1 +1,2 @@
-In dit hoofdstuk vindt u de informatie over docker  ![alt](Desktop/docker-image.jpeg)
+In dit hoofdstuk vindt u de informatie over docker
+![docker-image](https://github.com/user-attachments/assets/ace0561c-d7db-4f90-9c06-22c1e297c5e5)
