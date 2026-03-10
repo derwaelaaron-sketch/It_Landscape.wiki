@@ -1,1 +1,1 @@
-# Welkom bij GitHub wiki voor het vak It_Landscape
+dit is een footer dit je op alles ziet staan 
