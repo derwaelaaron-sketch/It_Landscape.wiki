@@ -1,1 +1,1 @@
-In dit hoofdstuk vindt u de informatie over docker  
+In dit hoofdstuk vindt u de informatie over docker  ![alt](url)
