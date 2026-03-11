@@ -1,6 +1,6 @@
 Hier  zal ik docker uitleggen 
 
-<img src="https://github.com/user-attachments/assets/ace0561c-d7db-4f90-9c06-22c1e297c5e5" width="500" height="250">
+<img src="https://github.com/user-attachments/assets/ace0561c-d7db-4f90-9c06-22c1e297c5e5" width="1000" height="250">
 
 ## Inleiding tot Docker
 Docker is een manier om software te draaien in kleine, afgescheiden omgevingen die we containers noemen. Je kunt het zien als een soort doosje waarin alles zit wat een applicatie nodig heeft: **de juiste versie van de programmeertaal, libraries, instellingen…** Daardoor werkt de applicatie overal hetzelfde, of je ze nu op je eigen laptop draait, op een server of in de cloud.
