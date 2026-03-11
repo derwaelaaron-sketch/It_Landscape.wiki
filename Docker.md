@@ -3,7 +3,7 @@ Hier  zal ik docker uitleggen
 <img src="https://github.com/user-attachments/assets/ace0561c-d7db-4f90-9c06-22c1e297c5e5" width="1000" height="250">
 
 ## Inleiding tot Docker
-Docker is een platform dat het eenvoudiger maakt om applicaties overal op dezelfde manier te laten draaien. Het idee is dat je een applicatie samen met alle benodigde onderdelen verpakt in een container. Zo’n container bevat de code, libraries, configuraties en afhankelijkheden, waardoor je niet langer afhankelijk bent van de instellingen van het systeem waarop je werkt.
+Docker is een platform dat het eenvoudiger maakt om applicaties overal op dezelfde manier te laten draaien. dat het probleem op lost **### it works on my machine** Het idee is dat je een applicatie samen met alle benodigde onderdelen verpakt in een container. Zo’n container bevat de code, libraries, configuraties en afhankelijkheden, waardoor je niet langer afhankelijk bent van de instellingen van het systeem waarop je werkt.
 Het grootste voordeel is dat een container zich overal hetzelfde gedraagt. Of je hem nu start op je laptop, een server of in de cloud, de omgeving blijft identiek. Dat maakt het ontwikkelen en uitrollen van software een stuk betrouwbaarder.
 Containers draaien bovendien volledig geïsoleerd van elkaar. Daardoor heb je geen last van conflicterende versies of afhankelijkheden. Ze zijn lichtgewicht, starten snel op en zijn ideaal voor moderne architecturen zoals microservices. Ook het uitrollen naar test-, staging- en productieomgevingen verloopt veel consistenter, omdat je telkens dezelfde container gebruikt.
 
