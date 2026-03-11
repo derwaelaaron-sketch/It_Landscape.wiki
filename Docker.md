@@ -3,7 +3,7 @@ Hier  zal ik docker uitleggen
 <img src="https://github.com/user-attachments/assets/ace0561c-d7db-4f90-9c06-22c1e297c5e5" width="500" height="250">
 
 ## Inleiding tot Docker
-Docker is een manier om software te draaien in kleine, afgescheiden omgevingen die we containers noemen. Je kunt het zien als een soort doosje waarin alles zit wat een applicatie nodig heeft: de juiste versie van de programmeertaal, libraries, instellingen… Daardoor werkt de applicatie overal hetzelfde, of je ze nu op je eigen laptop draait, op een server of in de cloud.
+Docker is een manier om software te draaien in kleine, afgescheiden omgevingen die we containers noemen. Je kunt het zien als een soort doosje waarin alles zit wat een applicatie nodig heeft: **de juiste versie van de programmeertaal, libraries, instellingen…** Daardoor werkt de applicatie overal hetzelfde, of je ze nu op je eigen laptop draait, op een server of in de cloud.
 
 ### Waarom is Docker handig?
 In softwareontwikkeling bots je vaak op het probleem dat iets op de ene computer perfect werkt, maar op een andere machine plots fouten geeft. Dat komt meestal door verschillen in configuratie of versies van software. Docker pakt dat probleem aan door de volledige omgeving mee in te pakken.
