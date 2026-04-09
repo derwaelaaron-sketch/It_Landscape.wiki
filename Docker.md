@@ -23,5 +23,5 @@ Voor studenten en ontwikkelaars is Docker een handige manier om snel een databas
 
 
 > [!TIP]
-> Helpful advice for doing things better or more easily.
+> Hier kan je een tip zetten voor meer info .
 
