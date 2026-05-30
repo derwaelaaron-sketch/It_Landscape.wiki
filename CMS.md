@@ -54,6 +54,11 @@ Hier voeg ik screenshots toe van:
 - het invullen van de content  
 - het eindresultaat van mijn CV‑pagina  
 
+
+
+
+
+
 ---
 
 # Slot
