@@ -1,4 +1,5 @@
-# MongoDB (korte uitleg)
+<img src="" width="1000" height="250">
+# MongoDB 
 
 MongoDB is een NoSQL database die werkt met documenten in plaats van tabellen.  
 Het lijkt op JSON, dus het is makkelijk om mee te werken. Je moet geen vaste structuur hebben.
