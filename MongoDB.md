@@ -18,8 +18,9 @@ Voorbeeld:
 
 ```json
 {
-  "naam": "Aaron",
-  "level": 12
+  "voornaam": "Aaron",
+  "achternaam": "Derwael",
+  "leefstijd": "20"
 }
 ```
 
