@@ -118,14 +118,3 @@ volumes:
 - container weg = data blijft  
 - dit is de juiste manier om MongoDB in Docker te draaien  
 
-## Starten
-```bash
-docker compose up -d
-```
-
-## Logs checken
-```bash
-docker logs <container_naam>
-```
-
-## Screenshot toevoegen
