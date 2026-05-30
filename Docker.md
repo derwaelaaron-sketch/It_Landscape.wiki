@@ -4,13 +4,13 @@ Hier  zal ik docker uitleggen
 
 # Inleiding tot Docker
 
-Docker is een manier om applicaties te draaien in containers.  
-Zo’n container is een kleine omgeving waar alles al klaarstaat voor die app.  
-Je moet dus niet meer bezig zijn met verkeerde versies of dingen die ontbreken.  
-Alles werkt overal hetzelfde, en dat maakt Docker super handig.
+Docker is een manier om apps te draaien in containers.  
+Zo’n container is gewoon een kleine omgeving waar alles al klaarstaat voor die app.  
+Je moet dus niet meer prutsen met verkeerde versies of dingen die ontbreken.  
+Alles werkt overal hetzelfde, en dat is waarom Docker zo handig is.
 
-Docker wordt tegenwoordig bijna overal gebruikt: bedrijven, cloud, DevOps, testing, development, enzovoort.  
-Het zorgt ervoor dat je snel kan werken zonder gedoe.
+Docker wordt tegenwoordig bijna overal gebruikt: bedrijven, cloud, DevOps, testing, development…  
+Het maakt alles gewoon veel makkelijker en sneller.
 
 ---
 
@@ -22,7 +22,7 @@ Het is eigenlijk gewoon een recept dat Docker volgt.
 
 In een Dockerfile leg je uit:
 - met welke basis je start  
-- waar je projectbestanden moeten komen  
+- waar je bestanden moeten komen  
 - welke dingen geïnstalleerd moeten worden  
 - wat er moet gebeuren wanneer de container start  
 
@@ -47,9 +47,9 @@ Het maakt het veel makkelijker om een volledige setup te draaien zonder alles ma
 
 # Slot
 
-Docker helpt om applicaties, databases en services snel en betrouwbaar te draaien.  
+Docker helpt om applicaties, databases en services snel en zonder gedoe te draaien.  
 Met een Dockerfile bouw je je eigen image, en met Docker Compose laat je alles samenwerken.  
-Doorheen het OPO gebruik ik Docker om echte dingen te draaien zoals webservers, API’s en databases.
+Doorheen het OPO gebruik ik Docker om dingen te draaien zoals webservers, API’s en databases.
 
 
 
