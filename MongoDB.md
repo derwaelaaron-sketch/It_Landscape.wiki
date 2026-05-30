@@ -1,4 +1,6 @@
-<img src="" width="1000" height="250">
+<img src="
+<img width="1536" height="1024" alt="Copilot_20260530_193209" src="https://github.com/user-attachments/assets/7daee675-609a-4a52-b60a-1a3c8606e09b" />
+" width="1000" height="250">
 # MongoDB 
 
 MongoDB is een NoSQL database die werkt met documenten in plaats van tabellen.  
