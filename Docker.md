@@ -7,34 +7,24 @@ Hier  zal ik docker uitleggen
 Docker is een manier om applicaties te draaien in containers.  
 Zo’n container is een kleine omgeving waar alles al klaarstaat voor die app.  
 Je moet dus niet meer bezig zijn met verkeerde versies of dingen die ontbreken.  
-Wat in een container zit, werkt overal hetzelfde — dat is waarom Docker zo handig is.
+Alles werkt overal hetzelfde, en dat maakt Docker super handig.
 
-Docker wordt tegenwoordig bijna overal gebruikt: bedrijven, cloud, DevOps, development, testing, noem maar op.
+Docker wordt tegenwoordig bijna overal gebruikt: bedrijven, cloud, DevOps, testing, development, enzovoort.  
+Het zorgt ervoor dat je snel kan werken zonder gedoe.
 
 ---
 
 # Dockerfile
 
 Een Dockerfile is een tekstbestand waarin je uitlegt hoe Docker een image moet bouwen.  
-Je beschrijft stap voor stap wat Docker moet doen.  
-Je kan het zien als een recept.
+Je beschrijft stap voor stap wat er moet gebeuren.  
+Het is eigenlijk gewoon een recept dat Docker volgt.
 
-## Voorbeeld Dockerfile + uitleg
-
-```dockerfile
-FROM node:18
-WORKDIR /app
-COPY . .
-RUN npm install
-CMD ["npm", "start"]
-```
-
-**Uitleg per regel:**
-- **FROM node:18** → start met een basisimage (Node.js 18).  
-- **WORKDIR /app** → map waar alles in komt te staan.  
-- **COPY . .** → kopieert je projectbestanden naar de container.  
-- **RUN npm install** → installeert dependencies.  
-- **CMD ["npm", "start"]** → start de applicatie wanneer de container draait.
+In een Dockerfile leg je uit:
+- met welke basis je start  
+- waar je projectbestanden moeten komen  
+- welke dingen geïnstalleerd moeten worden  
+- wat er moet gebeuren wanneer de container start  
 
 ---
 
@@ -44,50 +34,23 @@ Docker Compose gebruik je wanneer je meerdere containers tegelijk wil draaien.
 In plaats van alles apart te starten, zet je alles in één YAML‑bestand.  
 Compose zorgt ervoor dat alles samen opstart en samen werkt.
 
-## Wat je ermee kan
-- meerdere services tegelijk draaien  
+Met Docker Compose kan je:
+- meerdere services definiëren  
 - poorten instellen  
 - environment variabelen meegeven  
 - volumes gebruiken om data te bewaren  
 - afhankelijkheden aangeven  
 
-## Voorbeeld Docker Compose + uitleg
-
-```yaml
-services:
-  app:
-    image: node:18
-    volumes:
-      - .:/app
-    working_dir: /app
-    command: npm start
-    ports:
-      - "3000:3000"
-
-  mongo:
-    image: mongo:7
-    volumes:
-      - mongo_data:/data/db
-    ports:
-      - "27017:27017"
-
-volumes:
-  mongo_data:
-```
-
-**Wat dit aanmaakt:**
-- **app** → een Node.js container die je project draait.  
-- **mongo** → een MongoDB databasecontainer.  
-- **mongo_data** → volume dat ervoor zorgt dat je database niet verdwijnt.  
-- Poorten worden opengezet zodat je app en database bereikbaar zijn.  
+Het maakt het veel makkelijker om een volledige setup te draaien zonder alles manueel te moeten starten.
 
 ---
 
 # Slot
 
-Docker maakt het makkelijk om applicaties, databases en services te draaien zonder gedoe.  
-Met Dockerfile bouw je je eigen images, en met Docker Compose laat je alles samenwerken.  
+Docker helpt om applicaties, databases en services snel en betrouwbaar te draaien.  
+Met een Dockerfile bouw je je eigen image, en met Docker Compose laat je alles samenwerken.  
 Doorheen het OPO gebruik ik Docker om echte dingen te draaien zoals webservers, API’s en databases.
+
 
 
 
