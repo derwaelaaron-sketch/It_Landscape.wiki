@@ -121,3 +121,4 @@ volumes:
 - container weg = data blijft  
 - dit is de juiste manier om MongoDB in Docker te draaien  
 
+ik heb veel info over de layout gebruikt van youtube omdat het er mooi uitzag 
